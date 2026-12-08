@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wellness Home Solutions — explore Enagic water ionizers, learn about water options and book a personal product demonstration in Bengaluru.">
+  <meta name="theme-color" content="#073b4c">
+  <title>Wellness Home Solutions | Explore Better Water</title>
+  <style>
+    :root{--navy:#073b4c;--blue:#087e9b;--aqua:#36c5c9;--pale:#eaf8f8;--ink:#17323b;--muted:#5c737a;--white:#fff;--gold:#d9b56d}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fbfefe}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e2eeee}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);letter-spacing:.2px}
+    .mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,var(--aqua),var(--blue));display:grid;place-items:center;color:white;font-size:23px}
+    nav{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:650;color:#34545d}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font-weight:750;cursor:pointer;transition:.2s}
+    .btn-primary{background:var(--blue);color:white;box-shadow:0 8px 20px #087e9b30}.btn-primary:hover{background:var(--navy);transform:translateY(-2px)}
+    .btn-light{background:white;color:var(--navy)} .menu{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 20%,#a7eeee 0,transparent 30%),linear-gradient(120deg,#e9fbfa,#f7ffff 58%,#dff4f5);padding:88px 0 82px}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-block;color:var(--blue);background:#d8f5f2;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.06;letter-spacing:-2.4px;color:var(--navy);margin:18px 0}
+    h1 span{color:var(--blue)} .hero p{font-size:18px;color:#45636b;max-width:560px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .hero-visual{min-height:390px;border-radius:34px;background:linear-gradient(145deg,#b9eeee,#eaffff 55%,#7bcbd5);position:relative;display:grid;place-items:center;overflow:hidden;box-shadow:0 25px 65px #0a657326}
+    .orb{position:absolute;width:300px;height:300px;border-radius:50%;background:#ffffff66;right:-70px;top:-90px}
+    .water-art{position:relative;width:230px;height:300px;border:8px solid #faffff;border-radius:32px 32px 50px 50px;background:linear-gradient(90deg,#d9f8f8,#fff 45%,#b8e7ec);box-shadow:0 24px 50px #07566a30;transform:rotate(-5deg)}
+    .water-art:before{content:"";position:absolute;left:30px;right:30px;top:-25px;height:35px;border-radius:12px;background:#f9ffff;border:5px solid #d4f3f3}
+    .water-art:after{content:"WATER";position:absolute;left:0;right:0;top:115px;text-align:center;color:#087e9b;font-weight:900;letter-spacing:5px;font-size:20px}
+    .water-drop{position:absolute;font-size:90px;color:#40c4ce;opacity:.8;top:40px;left:68px}
+    .hero-note{position:absolute;bottom:24px;left:24px;background:#ffffffd9;padding:12px 16px;border-radius:15px;font-weight:750;color:var(--navy);font-size:13px}
+    section{padding:78px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.15;color:var(--navy);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid #e2eeee;border-radius:22px;padding:26px;box-shadow:0 10px 30px #0b52600a}
+    .card-icon{width:50px;height:50px;border-radius:16px;background:var(--pale);display:grid;place-items:center;font-size:25px;margin-bottom:18px}
+    .card h3{color:var(--navy);margin:0 0 8px;font-size:19px}.card p{color:var(--muted);margin:0;font-size:15px}
+    .soft{background:#effafa}.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .visual-panel{min-height:330px;border-radius:28px;background:linear-gradient(135deg,#c4f0ee,#eafafa);display:grid;place-items:center;position:relative;overflow:hidden}
+    .visual-panel .big-drop{font-size:145px;filter:drop-shadow(0 14px 12px #087e9b22)}
+    h2{color:var(--navy);font-size:clamp(30px,4vw,42px);line-height:1.18;margin:0 0 16px}.lead{color:var(--muted);font-size:17px}
+    .ticks{padding:0;list-style:none}.ticks li{padding:9px 0 9px 30px;position:relative;color:#34545d}.ticks li:before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:900}
+    .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:white;border:1px solid #deeeee;border-radius:20px;overflow:hidden}
+    .product-art{height:175px;background:linear-gradient(140deg,#d8f5f4,#f5ffff);display:grid;place-items:center;font-size:65px}
+    .product-body{padding:20px}.product h3{margin:0 0 6px;color:var(--navy)}.product p{margin:0;color:var(--muted);font-size:14px}
+    .note{font-size:13px;color:#637980;background:#f3f8f8;padding:14px 16px;border-radius:12px;margin-top:22px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}.step{background:white;padding:25px;border-radius:20px;border:1px solid #dceeee}.step:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--aqua);font-size:28px;font-weight:900;margin-bottom:10px}.step h3{margin:0 0 7px;color:var(--navy)}.step p{margin:0;color:var(--muted);font-size:14px}
+    .faq{max-width:800px;margin:auto}.faq details{background:white;border:1px solid #deeeee;border-radius:14px;padding:18px 20px;margin:10px 0}.faq summary{font-weight:750;color:var(--navy);cursor:pointer}.faq details p{color:var(--muted);margin:12px 0 0}
+    .contact{background:linear-gradient(125deg,#063b4b,#087e9b);color:white;border-radius:30px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.contact h2{color:white}.contact p{color:#d3eeee}.contact .btn{background:white;color:var(--navy)}
+    footer{background:#052e3b;color:#d0e5e7;padding:35px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.small{font-size:13px;color:#a9c6ca}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#20bd69;color:white;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:27px;box-shadow:0 8px 25px #0003}
+    @media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #deeeee}.nav.open nav{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{padding:60px 0}.hero-grid,.split,.contact{grid-template-columns:1fr}.hero-visual{min-height:300px}.cards,.product-grid,.steps{grid-template-columns:1fr 1fr}.contact{padding:32px}}
+    @media(max-width:520px){.cards,.product-grid,.steps{grid-template-columns:1fr}.hero-actions .btn{width:100%}section{padding:58px 0}.contact{padding:26px}.brand{font-size:14px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav" id="nav">
+    <a class="brand" href="#home"><span class="mark">💧</span><span>WELLNESS HOME SOLUTIONS</span></a>
+    <nav>
+      <a href="#about">About</a><a href="#water">Water Options</a><a href="#products">Products</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="https://wa.me/919180106304?text=Hello%2C%20I%27m%20interested%20in%20a%20water%20ionizer%20demonstration.">Book a Demo</a>
+    <button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Water • Wellness • Awareness</span>
+        <h1>Make every drop count with <span>better water choices.</span></h1>
+        <p>Explore Enagic water ionizer technology, understand the different water options and make an informed choice for your home.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/919180106304?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20product%20demonstration.">Book a Free Demo ↗</a>
+          <a class="btn btn-light" href="#products">Explore Products</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative water ionizer illustration">
+        <div class="orb"></div><div class="water-art"><span class="water-drop">💧</span></div>
+        <div class="hero-note">Discover water options for everyday use</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Welcome</span><h2>Water knowledge starts at home.</h2><p>Wellness Home Solutions helps families explore water ionizer products through clear information and personal demonstrations.</p></div>
+      <div class="cards">
+        <article class="card"><div class="card-icon">🔎</div><h3>Learn</h3><p>Understand water ionization, filtration and the different water settings available on compatible machines.</p></article>
+        <article class="card"><div class="card-icon">🏡</div><h3>Experience</h3><p>Request a product demonstration and see how the machine works before making a decision.</p></article>
+        <article class="card"><div class="card-icon">🤝</div><h3>Make an informed choice</h3><p>Get product information and assistance to compare models and understand ownership requirements.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="water">
+    <div class="wrap split">
+      <div class="visual-panel"><div class="big-drop">💧</div></div>
+      <div>
+        <span class="eyebrow">Explore water options</span><h2>Different settings for different household tasks.</h2>
+        <p class="lead">Depending on the model, Enagic ionizers offer several water settings. Always follow the product manual and use each setting only for its stated purpose.</p>
+        <ul class="ticks">
+          <li>Filtered water for drinking, as directed in the manual</li>
+          <li>Other pH settings for specific household uses</li>
+          <li>Strong acidic and strong alkaline settings for designated non-drinking uses</li>
+          <li>Water output and settings vary by model and incoming water quality</li>
+        </ul>
+        <p class="note">Important: Water ionizers are not medical devices. Do not use ionized water to diagnose, treat or prevent disease, and do not replace prescribed treatment or medical advice.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Enagic product range</span><h2>Explore the product family.</h2><p>Ask for current model availability, specifications, pricing and warranty details.</p></div>
+      <div class="product-grid">
+        <article class="product"><div class="product-art">💧</div><div class="product-body"><h3>Kangen Water K8</h3><p>A premium countertop water ionizer in the Enagic range. Ask for model specifications and demonstration.</p></div></article>
+        <article class="product"><div class="product-art">🌊</div><div class="product-body"><h3>Leveluk SD501</h3><p>A well-known Enagic water ionizer model. Compare its features and operation with other models.</p></div></article>
+        <article class="product"><div class="product-art">✨</div><div class="product-body"><h3>Leveluk JRIV</h3><p>A compact option in the product range. Contact us to check suitability and current availability.</p></div></article>
+        <article class="product"><div class="product-art">🔹</div><div class="product-body"><h3>Super 501</h3><p>Explore the model's intended use, features and installation requirements.</p></div></article>
+        <article class="product"><div class="product-art">🚰</div><div class="product-body"><h3>Anespa DX</h3><p>Ask about the Enagic bath and shower system, installation and maintenance.</p></div></article>
+        <article class="product"><div class="product-art">📋</div><div class="product-body"><h3>Need help choosing?</h3><p>Tell us about your home setup and we'll help you review the available product information.</p><a class="btn btn-primary" style="margin-top:14px" href="https://wa.me/919180106304?text=Please%20help%20me%20compare%20Enagic%20models.">Compare models</a></div></article>
+      </div>
+      <p class="note">Product names and trademarks belong to their respective owner, Enagic. Wellness Home Solutions is an independent distributor contact point and is not presented as Enagic's corporate website. Confirm all specifications, prices, warranty terms and availability with the official documentation.</p>
+    </div>
+  </section>
+
+  <section class="soft">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Simple process</span><h2>See it. Understand it. Decide.</h2><p>No pressure — get the information you need before deciding whether a product is right for your home.</p></div>
+      <div class="steps">
+        <article class="step"><h3>Get in touch</h3><p>Send a WhatsApp message with your questions or preferred demonstration time.</p></article>
+        <article class="step"><h3>Attend a demo</h3><p>Explore the machine, its settings, operation, care and maintenance.</p></article>
+        <article class="step"><h3>Review your options</h3><p>Compare official product details and costs, then decide at your own pace.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">FAQs</span><h2>Questions, answered clearly.</h2></div>
+      <div class="faq">
+        <details><summary>Can I book a home demonstration?</summary><p>Yes. Contact us on WhatsApp to discuss availability and arrange a demonstration in your area.</p></details>
+        <details><summary>Is ionized water a treatment for health conditions?</summary><p>No. A water ionizer is not a medical device and its water should not be promoted as a treatment or cure. Speak with a qualified healthcare professional about medical concerns.</p></details>
+        <details><summary>Which model should I choose?</summary><p>The right model depends on your requirements, budget, water supply and the official product specifications. A demonstration can help you compare options.</p></details>
+        <details><summary>Do the machines need maintenance?</summary><p>Yes. Follow the manufacturer's instructions for cleaning, filter replacement, water quality and servicing. Requirements differ by model and usage.</p></details>
+        <details><summary>Do you serve areas across Bengaluru?</summary><p>Contact us to confirm demonstration availability in Whitefield, Marathahalli, Sarjapur, Bellandur, Varthur and nearby areas.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div><span class="eyebrow" style="background:#ffffff20;color:#b9ffff">Let's connect</span><h2>Curious about water ionizers?</h2><p>Book a personal product demonstration or ask us a question. We'll help you explore the options.</p><p><strong>Wellness Home Solutions</strong><br>Harsha | Bengaluru</p></div>
+        <div><a class="btn" href="https://wa.me/919180106304?text=Hello%20Harsha%2C%20I%27m%20interested%20in%20Enagic%20water%20ionizers.%20Please%20share%20more%20details.">Chat on WhatsApp ↗</a><p style="margin-top:16px">Call / WhatsApp<br><strong style="font-size:22px;color:white">+91 91801 06304</strong></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <div><strong>💧 Wellness Home Solutions</strong><div class="small">Water • Wellness • Awareness</div></div>
+    <div class="small">© <span id="year"></span> Wellness Home Solutions. All rights reserved.</div>
+  </div>
+  <div class="wrap small" style="margin-top:18px">Information on this website is for general product awareness only, not medical advice. No health outcome is guaranteed. Product details are subject to official manufacturer documentation.</div>
+</footer>
+<a class="wa-float" aria-label="Chat on WhatsApp" href="https://wa.me/919180106304?text=Hello%2C%20I%27d%20like%20to%20know%20more." title="Chat on WhatsApp">☏</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
